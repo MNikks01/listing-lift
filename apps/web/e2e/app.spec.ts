@@ -36,7 +36,7 @@ test("a dealer adds notes and a photo, and gets a read, priced listing", async (
   await expect(page.getByLabel("Make", { exact: true })).toHaveValue("Komatsu");
   await expect(page.getByRole("spinbutton", { name: "Year" })).toHaveValue("2018");
   await expect(page.getByText("Range ₹19 lakh to ₹21 lakh")).toBeVisible();
-  await expect(page.getByText("The middle half of from 3 sales of the same model", { exact: false })).toBeVisible();
+  await expect(page.getByText("The middle half of 3 sales of the same model", { exact: false })).toBeVisible();
   await expect(page.getByRole("img", { name: "Photo 1 of the machine" })).toBeVisible();
 
   // A year newer is worth more; the estimate follows the edit.

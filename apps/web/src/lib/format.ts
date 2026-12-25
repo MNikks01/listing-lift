@@ -53,8 +53,8 @@ export const STATUS_TONE = { draft: "neutral", extracting: "warn", ready: "good"
 
 export const BASIS_TEXT = { model: "the same model", make: "the same make", category: "the same type" } as const;
 
-/** One line on where an estimate came from: "from 22 sales of the same model". */
-export const basis = (e: Exclude<Estimate, { reason: string }>) => `from ${count(e.count, "sale")} of ${BASIS_TEXT[e.basis]}`;
+/** Where an estimate came from: "22 sales of the same model". */
+export const basis = (e: Exclude<Estimate, { reason: string }>) => `${count(e.count, "sale")} of ${BASIS_TEXT[e.basis]}`;
 
 export const VERDICT_TEXT = {
   below: "Priced below the market range",

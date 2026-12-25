@@ -19,6 +19,6 @@ describe("format", () => {
     expect(when("2026-12-22T09:00:00Z")).toBe("22 Dec 2026, 09:00 UTC");
     expect(hours(null)).toBe("hours not given");
     expect(hours(6450)).toBe("6,450 hours");
-    expect(basis({ lowPaise: 1, midPaise: 2, highPaise: 3, basis: "make", count: 1, comps: [] })).toBe("from 1 sale of the same make");
+    expect(basis({ lowPaise: 1, midPaise: 2, highPaise: 3, basis: "make", count: 1, comps: [] })).toBe("1 sale of the same make");
   });
 });
